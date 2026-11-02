@@ -10,6 +10,24 @@
   "apps": [
     {
       "beta": false,
+      "name": "Teatime",
+      "bundleIdentifier": "co.teatime.de",
+      "developerName": "SEU",
+      "subtitle": "Could be terraria",
+      "version": "4.5.4",
+      "versionDate": "2026-11-02T21:14:59.646Z",
+      "versionDescription": "Added from SEU HQ.",
+      "downloadURL": "https://github.com/uxp70/raw-file-website/releases/download/files/1793653909-Terraria_4.5.4_13.0_LeTi.ipa",
+      "localizedDescription": "Could be terraria",
+      "iconURL": "https://raw.githubusercontent.com/uxp70/raw-file-website/main/uploads/IMG_3956.jpeg",
+      "tintColor": "007AFF",
+      "size": 190835851,
+      "screenshotURLs": [
+
+      ]
+    },
+    {
+      "beta": false,
       "name": "ModSnap",
       "bundleIdentifier": "seuseu.modsnap.app",
       "developerName": "SEU",
