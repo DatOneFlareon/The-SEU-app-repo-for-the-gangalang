@@ -10,6 +10,24 @@
   "apps": [
     {
       "beta": false,
+      "name": "Delaroon",
+      "bundleIdentifier": "co.dellarune.de",
+      "developerName": "SEU",
+      "subtitle": "May be deltarune",
+      "version": "1.0",
+      "versionDate": "2026-11-03T12:33:51.985Z",
+      "versionDescription": "Added from SEU HQ.",
+      "downloadURL": "https://github.com/uxp70/raw-file-website/releases/download/files/1793708749-Deltarune.ipa",
+      "localizedDescription": "May be deltarune",
+      "iconURL": "https://raw.githubusercontent.com/uxp70/raw-file-website/main/uploads/IMG_3956.jpeg",
+      "tintColor": "007AFF",
+      "size": 70277266,
+      "screenshotURLs": [
+
+      ]
+    },
+    {
+      "beta": false,
       "name": "Under",
       "bundleIdentifier": "co.under.de",
       "developerName": "SEU",
