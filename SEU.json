@@ -10,6 +10,24 @@
   "apps": [
     {
       "beta": false,
+      "name": "Under",
+      "bundleIdentifier": "co.under.de",
+      "developerName": "SEU",
+      "subtitle": "Might be undertale",
+      "version": "1.0",
+      "versionDate": "2026-11-03T12:22:22.102Z",
+      "versionDescription": "Added from SEU HQ.",
+      "downloadURL": "https://github.com/uxp70/raw-file-website/releases/download/files/1793708193-Undertale.ipa",
+      "localizedDescription": "Might be undertale",
+      "iconURL": "https://raw.githubusercontent.com/uxp70/raw-file-website/main/uploads/IMG_3956.jpeg",
+      "tintColor": "007AFF",
+      "size": 140616941,
+      "screenshotURLs": [
+
+      ]
+    },
+    {
+      "beta": false,
       "name": "Teatime",
       "bundleIdentifier": "co.teatime.de",
       "developerName": "SEU",
