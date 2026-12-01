@@ -10,6 +10,24 @@
   "apps": [
     {
       "beta": false,
+      "name": "Geometry",
+      "bundleIdentifier": "com.robtop.geometryjump",
+      "developerName": "SEU",
+      "subtitle": "@kamohacks | Geometry Dash 🆕⬆️⬆️ 🔩Hack Features🔩 ✅ God Mode / No Clip → Pass through obstacles and hazards unharmed ✅Show Object Hit-markers →…",
+      "version": "2.2091",
+      "versionDate": "2026-12-01T08:22:22.959Z",
+      "versionDescription": "Added from SEU HQ.",
+      "downloadURL": "https://github.com/uxp70/raw-file-website/releases/download/files/1796112056-17029-Geometry_-_KamoHacks__2.2091_.ipa",
+      "localizedDescription": "@kamohacks | Geometry Dash 🆕⬆️⬆️ 🔩Hack Features🔩 ✅ God Mode / No Clip → Pass through obstacles and hazards unharmed ✅Show Object Hit-markers →…",
+      "iconURL": "https://raw.githubusercontent.com/uxp70/raw-file-website/main/uploads/IMG_3956.jpeg",
+      "tintColor": "007AFF",
+      "size": 152191579,
+      "screenshotURLs": [
+
+      ]
+    },
+    {
+      "beta": false,
       "name": "Delaroon",
       "bundleIdentifier": "co.dellarune.de",
       "developerName": "SEU",
